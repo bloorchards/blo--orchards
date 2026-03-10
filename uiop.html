@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BLO Orchards</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+background:#f4fff4;
+}
+
+/* NAVBAR */
+
+nav{
+background:#2e7d32;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 8%;
+flex-wrap:wrap;
+}
+
+nav h1{
+color:white;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+flex-wrap:wrap;
+}
+
+nav ul li{
+margin:10px;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+font-weight:bold;
+transition:0.3s;
+}
+
+nav ul li a:hover{
+color:#ffd54f;
+}
+
+/* HOME */
+
+.home{
+height:85vh;
+background:linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),
+url("https://images.unsplash.com/photo-1501004318641-b39e6451bec6");
+background-size:cover;
+background-position:center;
+
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+
+animation:fadeIn 2s;
+}
+
+.home h2{
+font-size:45px;
+}
+
+.home p{
+font-size:20px;
+margin-top:10px;
+}
+
+/* GALLERY */
+
+.gallery{
+padding:60px 8%;
+text-align:center;
+}
+
+.gallery h2{
+color:#2e7d32;
+margin-bottom:40px;
+}
+
+.products{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+border-radius:12px;
+overflow:hidden;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+transition:0.4s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.card img{
+width:100%;
+height:200px;
+object-fit:cover;
+}
+
+.card h3{
+padding:15px;
+}
+
+/* ABOUT */
+
+.about{
+background:#e8f5e9;
+padding:60px 8%;
+text-align:center;
+}
+
+.about h2{
+color:#2e7d32;
+margin-bottom:20px;
+}
+
+/* CONTACT */
+
+.contact{
+padding:60px 8%;
+text-align:center;
+}
+
+.contact h2{
+color:#2e7d32;
+margin-bottom:20px;
+}
+
+.contact input,
+.contact textarea{
+width:100%;
+max-width:500px;
+padding:12px;
+margin:10px;
+border-radius:6px;
+border:1px solid #ccc;
+}
+
+.contact button{
+padding:12px 25px;
+background:#2e7d32;
+color:white;
+border:none;
+cursor:pointer;
+transition:0.3s;
+}
+
+.contact button:hover{
+background:#1b5e20;
+}
+
+/* FOOTER */
+
+footer{
+background:#2e7d32;
+color:white;
+text-align:center;
+padding:15px;
+}
+
+/* ANIMATION */
+
+@keyframes fadeIn{
+
+from{
+opacity:0;
+transform:translateY(-30px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+/* MOBILE */
+
+@media(max-width:600px){
+
+.home h2{
+font-size:32px;
+}
+
+.home p{
+font-size:16px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+
+<h1>BLO Orchards</h1>
+
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#gallery">Gallery</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</nav>
+
+<section class="home" id="home">
+
+<h2>Fresh Fruits From BLO Orchards</h2>
+<p>Natural • Organic • Farm Fresh</p>
+
+</section>
+
+<section class="gallery" id="gallery">
+
+<h2>Our Fresh Fruits</h2>
+
+<div class="products">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1567306226416-28f0efdc88ce">
+<h3>Fresh Apples</h3>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1574226516831-e1dff420e8f8">
+<h3>Juicy Oranges</h3>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1550258987-190a2d41a8ba">
+<h3>Sweet Mangoes</h3>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1587135991058-8816c1a7b3b4">
+<h3>Pears</h3>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1576402187878-974f70c890a5">
+<h3>Fresh Strawberries</h3>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1601004890684-d8cbf643f5f2">
+<h3>Organic Grapes</h3>
+</div>
+
+</div>
+
+</section>
+
+<section class="about" id="about">
+
+<h2>About BLO Orchards</h2>
+
+<p>
+BLO Orchards is dedicated to growing fresh organic fruits using natural
+farming techniques. We bring healthy farm products directly from our
+orchards to your table.
+</p>
+
+</section>
+
+<section class="contact" id="contact">
+
+<h2>Contact Us</h2>
+
+<input type="text" placeholder="Your Name">
+
+<input type="email" placeholder="Your Email">
+
+<textarea rows="5" placeholder="Message"></textarea>
+
+<br>
+
+<button>Send Message</button>
+
+</section>
+
+<footer>
+
+<p>© 2026 BLO Orchards | Fresh From Nature</p>
+
+</footer>
+
+</body>
+</html>
